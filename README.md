@@ -52,7 +52,7 @@ The main objectives of this project are:
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Busan_in_South_Korea.svg/640px-Busan_in_South_Korea.svg.png" width="500" alt="Busan South Korea Map" />
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Busan%20-map.png?width=800" width="500" alt="Administrative Map of Busan, South Korea" />
 
 **Busan, South Korea**
 

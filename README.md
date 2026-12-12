@@ -1,23 +1,10 @@
 
 <div align="left">
 
-# ✦ BUSAN RAIN FALL
+# ✦ BUSAN RAINFALL
 ### RAINFALL TREND & SPATIAL ANALYSIS (2014–2024)
 
 **A Data-Driven Exploration of Rainfall Patterns in Busan, South Korea**
-
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-DATA%20ANALYSIS-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/CLIMATE-ANALYSIS-2E8B57?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PERIOD-2014--2024-7955C8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-COMPLETED-F08DB8?style=for-the-badge" />
-</p>
-
-<p>
-  <a href="https://github.com/noprianfadhilah/Trend-Curah-Hujan-di-Busan-2014-2024-">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github" />
-  </a>
-</p>
 
 </div>
 
